@@ -12,6 +12,9 @@ There is no source code available. All information on how this tool examines gam
 
 [Preview Video, or Basic Tutorial](https://www.youtube.com/watch?v=J5PKTTShcdg)
 
+**Update** (ca. Dec 26)
+* Editor can now open STY (story or .sty) files and edit embeded BTL binary scripts inside them.
+
 
 Prerequisites
 ----------------
